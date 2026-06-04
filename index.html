@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BE Masterclass — Landing Page Variations</title>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--mv-purple:#7A12D4;--mv-purple-dark:#5E0EA6;--mv-blue:#7ABFFF;--mv-bg-blue:#EBF5FF;--mv-bg-purple:#F5E7FF;--mv-ink:#1A1A2A;--mv-ink-soft:#4A4A5A}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Hanken Grotesk',Verdana,system-ui,sans-serif;color:var(--mv-ink);background:#fafbfd;line-height:1.6}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+.hero{background:var(--mv-ink);color:#fff;padding:64px 0 56px}
+.eyebrow{font-size:13px;text-transform:uppercase;letter-spacing:.12em;font-weight:700;color:var(--mv-blue)}
+h1{font-size:clamp(30px,4vw,44px);font-weight:800;margin:14px 0;line-height:1.1}
+.hero p{color:#cfc8de;max-width:680px;font-size:18px}
+.context{background:#fff;border:1px solid #e8e4f0;border-radius:14px;padding:26px 30px;margin:36px 0;display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.context div .n{font-size:30px;font-weight:800;color:var(--mv-purple)}
+.context div .l{font-size:14px;color:var(--mv-ink-soft)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin:14px 0 50px}
+.card{background:#fff;border:1px solid #e8e4f0;border-radius:18px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 8px 30px rgba(26,26,42,.06)}
+.card .top{padding:28px 26px 0}
+.tag{display:inline-block;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--mv-purple);background:var(--mv-bg-purple);padding:5px 12px;border-radius:60px;margin-bottom:14px}
+.card h2{font-size:22px;font-weight:800;margin-bottom:8px;line-height:1.15}
+.card .angle{font-size:15px;color:var(--mv-ink-soft);margin-bottom:16px}
+.card .lever{font-size:13.5px;background:var(--mv-bg-blue);border-radius:10px;padding:12px 14px;margin-bottom:8px}
+.card .lever b{color:var(--mv-purple)}
+.card .aud{font-size:13.5px;background:var(--mv-bg-purple);border-radius:10px;padding:12px 14px;margin-bottom:8px}
+.card .aud b{color:var(--mv-purple)}
+.card .meta{font-size:13px;color:var(--mv-ink-soft);padding:0 26px 18px}
+.card .meta li{margin:6px 0 6px 18px}
+.card a.view{margin-top:auto;display:block;background:var(--mv-purple);color:#fff;text-align:center;padding:16px;font-weight:700;text-decoration:none;font-size:15px}
+.card a.view:hover{background:var(--mv-purple-dark)}
+h3.sec{font-size:14px;text-transform:uppercase;letter-spacing:.1em;color:var(--mv-ink-soft);margin:30px 0 14px}
+.note{background:#fff;border:1px solid #e8e4f0;border-left:4px solid var(--mv-blue);border-radius:10px;padding:20px 24px;font-size:15px;margin-bottom:14px}
+.note b{color:var(--mv-ink)}
+@media(max-width:860px){.cards,.context{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <p class="eyebrow">Be Extraordinary &middot; Masterclass Registration</p>
+    <h1>The 3 Most Important Questions<br>Landing Page Variations</h1>
+    <p>Three brand-aligned variations of the masterclass sign-up page, all built for the same audience: <b style="color:#fff">female first, 35–60</b>. Audience stays constant, so the only variable is the angle, and a winner tells us which angle converts her best. The sign-up form is unchanged from the live page.</p>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="context">
+    <div><div class="n">19%</div><div class="l">Current sign-up rate (purpose-var). Solid for cold Meta traffic; headroom is in proof and above-fold clarity.</div></div>
+    <div><div class="n">1 var = 1 lever</div><div class="l">Each page changes one primary thing, so a winner tells us why it won.</div></div>
+    <div><div class="n">100% real proof</div><div class="l">Every quote is a real student from the BE stories database. Nothing invented.</div></div>
+  </div>
+
+  <h3 class="sec">The three variations</h3>
+  <div class="cards">
+
+    <div class="card">
+      <div class="top">
+        <span class="tag">Variation 1</span>
+        <h2>The Piece of Paper</h2>
+        <p class="angle">You don't watch a webinar, you leave with one written page. The exercise sheet is the hero, plus a "rate your clarity 1–10" hook.</p>
+        <div class="lever"><b>Lever tested:</b> above-fold concreteness + brevity.</div>
+      </div>
+      <ul class="meta">
+        <li>Interactive clarity scale (1–10)</li>
+        <li>Visual 3-column sheet in hero</li>
+        <li>Cathy + Ronan case studies</li>
+      </ul>
+      <a class="view" href="v1-piece-of-paper.html">View Variation 1 &rarr;</a>
+    </div>
+
+    <div class="card">
+      <div class="top">
+        <span class="tag">Variation 2</span>
+        <h2>Most of Your Goals Aren't Yours</h2>
+        <p class="angle">A pattern interrupt: the goals you chase were inherited from parents, culture, and your feed. Carried by Vishen's Bill Gates story.</p>
+        <div class="lever"><b>Lever tested:</b> emotional identification + narrative depth.</div>
+      </div>
+      <ul class="meta">
+        <li>"3 feet from Bill Gates" story</li>
+        <li>50% of lawyers depressed stat</li>
+        <li>Career / purpose testimonials</li>
+      </ul>
+      <a class="view" href="v2-not-your-goals.html">View Variation 2 &rarr;</a>
+    </div>
+
+    <div class="card">
+      <div class="top">
+        <span class="tag">Variation 3</span>
+        <h2>Masters Know What They Want</h2>
+        <p class="angle">Clarity as a manifesting technique. "The master never changes his mind," backed by stacked proof.</p>
+        <div class="lever"><b>Lever tested:</b> social proof density.</div>
+      </div>
+      <ul class="meta">
+        <li>4.94 rating + 1M+ proof bar</li>
+        <li>6-card testimonial wall</li>
+        <li>Celebrity practitioners (Bianca, Miguel)</li>
+      </ul>
+      <a class="view" href="v3-masters.html">View Variation 3 &rarr;</a>
+    </div>
+
+  </div>
+
+  <p style="height:20px"></p>
+</div>
+</body>
+</html>

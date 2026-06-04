@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Most of Your Goals Aren't Actually Yours | Free Masterclass with Vishen Lakhiani</title>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --mv-purple:#7A12D4; --mv-purple-dark:#5E0EA6; --mv-blue:#7ABFFF;
+  --mv-bg-blue:#EBF5FF; --mv-bg-purple:#F5E7FF;
+  --mv-ink:#1A1A2A; --mv-ink-soft:#4A4A5A; --mv-white:#FFFFFF;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Hanken Grotesk',Verdana,system-ui,sans-serif;color:var(--mv-ink);background:var(--mv-white);line-height:1.65;font-size:18px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+.narrow{max-width:700px;margin:0 auto}
+.eyebrow{font-size:13px;text-transform:uppercase;letter-spacing:.12em;font-weight:700;color:var(--mv-purple)}
+h1{font-size:clamp(38px,5.6vw,62px);font-weight:800;line-height:1.05;letter-spacing:-.015em;margin:18px 0}
+h2{font-size:clamp(26px,3.4vw,38px);font-weight:700;line-height:1.15;margin-bottom:16px}
+.sub{font-size:clamp(18px,2vw,21px);color:var(--mv-ink-soft)}
+.btn{display:inline-block;background:var(--mv-purple);color:#fff;border:none;border-radius:60px;padding:18px 42px;font-family:inherit;font-size:17px;font-weight:700;cursor:pointer;text-decoration:none;transition:background .15s}
+.btn:hover{background:var(--mv-purple-dark)}
+section{padding:76px 0}
+.center{text-align:center}
+
+/* hero — editorial, dark */
+.hero{background:var(--mv-ink);color:#fff;padding:88px 0 96px;text-align:center}
+.hero .sub{color:#cfc8de;max-width:680px;margin:0 auto}
+.hero-note{margin-top:16px;font-size:15px;color:#8d83a3}
+.strike{position:relative;white-space:nowrap}
+.strike::after{content:"";position:absolute;left:-2%;right:-2%;top:54%;height:5px;background:var(--mv-blue);transform:rotate(-1.6deg);border-radius:3px}
+
+/* inherited goals */
+.inherit{background:var(--mv-bg-purple)}
+.inherit-list{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:36px}
+.inherit-card{position:relative;background:#fff;border-radius:14px;padding:24px 28px 28px;box-shadow:0 6px 24px rgba(26,26,42,.05)}
+.inherit-card .qmark{font-family:Georgia,'Times New Roman',serif;font-size:62px;line-height:1;color:var(--mv-purple);opacity:.22;display:block;height:36px}
+.inherit-card p{font-size:16px;color:var(--mv-ink-soft)}
+.inherit-card .goal{font-size:20px;font-weight:700;color:var(--mv-ink);line-height:1.3;margin:0 0 8px}
+.inherit-card .from{font-size:14px;color:var(--mv-purple);font-weight:700;margin:0 0 14px}
+
+/* story */
+.story p{margin-bottom:22px;font-size:19px}
+.story .drop::first-letter{font-size:64px;font-weight:800;float:left;line-height:.85;padding:6px 12px 0 0;color:var(--mv-purple)}
+.pull{border-left:4px solid var(--mv-purple);padding:6px 0 6px 26px;margin:34px 0;font-size:24px;font-weight:700;line-height:1.35}
+.attribution{font-size:15px;color:var(--mv-ink-soft);font-weight:400;margin-top:8px}
+
+/* stat band */
+.statband{background:var(--mv-ink);color:#fff;text-align:center;padding:72px 0}
+.statband .stat-line{max-width:900px;margin:0 auto 18px;font-weight:800;line-height:1.05;letter-spacing:-.01em;font-size:clamp(30px,4.6vw,52px)}
+.statband .stat-line b{color:var(--mv-blue);font-size:1.5em;vertical-align:-.04em;margin-right:.06em}
+.statband p{color:#cfc8de;max-width:660px;margin:0 auto;font-size:17px}
+
+/* steps — a connected journey */
+.steps{max-width:680px;margin:48px auto 0;position:relative}
+.step{position:relative;padding:0 0 40px 84px}
+.step:last-child{padding-bottom:0}
+/* connecting line to the next node */
+.step::before{content:"";position:absolute;left:28px;top:14px;bottom:-12px;width:3px;
+  background:linear-gradient(var(--mv-purple),var(--mv-blue))}
+.step:last-child::before{display:none}
+.step .node{position:absolute;left:0;top:0;width:58px;height:58px;border-radius:50%;
+  background:var(--mv-purple);color:#fff;display:flex;align-items:center;justify-content:center;
+  font-weight:800;font-size:23px;box-shadow:0 8px 20px rgba(122,18,212,.32);z-index:1}
+.step:nth-child(2) .node{background:#6a1fc0}
+.step:nth-child(3) .node{background:#5b2bbf}
+.step:nth-child(4) .node{background:linear-gradient(135deg,#4a37bf,var(--mv-blue))}
+.step h3{font-size:21px;margin-bottom:6px;padding-top:11px;line-height:1.2}
+.step p{color:var(--mv-ink-soft);font-size:16px}
+
+/* quotes */
+.quotes{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:36px}
+.quote{background:#fff;border:1px solid #e8eef6;border-radius:14px;padding:28px;box-shadow:0 6px 24px rgba(26,26,42,.05);display:flex;flex-direction:column}
+.quote p{font-size:16px;margin-bottom:14px}
+.quote .who{display:flex;align-items:center;gap:12px;margin-top:auto;font-size:13.5px;color:var(--mv-ink-soft)}
+.quote .who .av,.quote .who .mono{width:48px;height:48px;border-radius:50%;flex:0 0 48px}
+.quote .who .av{object-fit:cover}
+.quote .who .mono{display:flex;align-items:center;justify-content:center;color:#fff;font-weight:800;font-size:19px}
+.quote .who strong{color:var(--mv-ink)}
+.stars{color:#F5A623;letter-spacing:2px;font-size:14px;margin-bottom:10px}
+
+/* vishen */
+.vishen .wrap{display:grid;grid-template-columns:380px 1fr;gap:48px;align-items:center}
+.headshot{width:100%;aspect-ratio:1/1;border-radius:14px;object-fit:cover;object-position:center;display:block}
+.vishen p{color:var(--mv-ink-soft);font-size:16.5px;margin-bottom:14px}
+.logos{display:flex;gap:26px;flex-wrap:wrap;margin-top:22px;font-weight:700;font-size:14px;letter-spacing:.05em;color:#a9a3b8}
+
+/* form */
+.form-section{background:var(--mv-bg-blue)}
+.form-card{background:#fff;border-radius:18px;padding:42px;max-width:560px;margin:36px auto 0;box-shadow:0 14px 44px rgba(26,26,42,.09);text-align:left}
+.form-card label{display:block;font-size:14px;font-weight:600;margin:16px 0 6px}
+.form-card input,.form-card select{width:100%;padding:14px 16px;border:1.5px solid #d9dce6;border-radius:10px;font-family:inherit;font-size:16px;background:#fff}
+.form-card .btn{width:100%;margin-top:24px;text-align:center}
+.legal{font-size:12px;color:var(--mv-ink-soft);margin-top:16px;line-height:1.5}
+.fixed-note{font-size:11px;color:#b0a8c2;text-align:center;margin-top:10px;text-transform:uppercase;letter-spacing:.08em}
+
+/* faq */
+details{border-bottom:1px solid #e8e4f0;padding:18px 0}
+summary{font-weight:700;font-size:17px;cursor:pointer;list-style:none;display:flex;justify-content:space-between}
+summary::after{content:"+";color:var(--mv-purple);font-size:22px;font-weight:400}
+details[open] summary::after{content:"–"}
+details p{margin-top:10px;color:var(--mv-ink-soft);font-size:16px}
+
+footer{padding:40px 0;text-align:center;font-size:12.5px;color:#9a96a8;max-width:680px;margin:0 auto}
+
+@media(max-width:860px){
+  .inherit-list,.quotes{grid-template-columns:1fr}
+  .vishen .wrap{grid-template-columns:1fr}
+  section{padding:56px 0}
+}
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="wrap">
+    <p class="eyebrow" style="color:var(--mv-blue)">Free Masterclass with Vishen Lakhiani</p>
+    <h1>Most of your goals aren't<br>actually <span class="strike">yours.</span></h1>
+    <p class="sub">You inherited them. From your parents, your culture, your feed. In this free 38-minute masterclass, Vishen Lakhiani shows you how to tell the difference, and walks you through the written exercise that surfaces the goals that are truly yours.</p>
+    <p style="margin-top:30px"><a class="btn" href="#reserve">Reserve my spot now</a></p>
+    <p class="hero-note">Free to attend &middot; 38 minutes &middot; Playing for a limited time</p>
+  </div>
+</header>
+
+<!-- INHERITED GOALS -->
+<section class="inherit">
+  <div class="wrap">
+    <div class="narrow center">
+      <h2>Sound familiar?</h2>
+      <p class="sub">Most goals people set aren't goals. They're the residue of someone else's expectations, dressed up in personal language.</p>
+    </div>
+    <div class="inherit-list">
+      <div class="inherit-card">
+        <span class="qmark">&#8220;</span>
+        <p class="goal">Get the safe, respectable career.</p>
+        <p class="from">&#8211; Inherited from your parents</p>
+        <p>The one that's now half automated by something that didn't exist when you started.</p>
+      </div>
+      <div class="inherit-card">
+        <span class="qmark">&#8220;</span>
+        <p class="goal">Hit the milestones on schedule.</p>
+        <p class="from">&#8211; Inherited from your culture</p>
+        <p>Degree, title, house. You're busy, you're fine. And life still feels like Groundhog Day.</p>
+      </div>
+      <div class="inherit-card">
+        <span class="qmark">&#8220;</span>
+        <p class="goal">Put yourself last.</p>
+        <p class="from">&#8211; Inherited from everyone else</p>
+        <p>So long spent putting family, work, and obligations first that "what do I want?" has no answer.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STORY -->
+<section>
+  <div class="wrap narrow story">
+    <p class="eyebrow">Vishen's story</p>
+    <h2>Three feet from Bill Gates, and ashamed to shake his hand</h2>
+    <p class="drop">In 1998 I was an intern at Microsoft, part of the 1% of graduates who landed the most lucrative job a person in my career could hope for. Bill Gates invited us to a barbecue at his home on Lake Washington. Everyone was buzzing. We were like kids from Hogwarts meeting Dumbledore.</p>
+    <p>But standing there, in the home of the richest man in the world, I realized something was off. I dreaded waking up every morning. I loved photography, performing arts, working with people. And I'd given up all of it because it wasn't "practical." I had followed every rule my family and culture handed me, and ended up somewhere that felt completely wrong.</p>
+    <p>People were lining up to shake his hand. I couldn't. Because deep down I knew I shouldn't even be there.</p>
+    <p>Eleven weeks later I was fired. It was the best thing that ever happened to me, because it forced me to ask a new question. Not what my grandfather wanted. Not what my culture said made sense. <strong>What do I want?</strong> Everything I've built since, including Mindvalley, started with that question and one piece of paper.</p>
+    <div class="pull">"Like a really efficient train pulling into the wrong station."</div>
+    <p class="center"><a class="btn" href="#reserve">Reserve my spot now</a></p>
+  </div>
+</section>
+
+<!-- STAT BAND -->
+<section class="statband">
+  <div class="wrap">
+    <p class="stat-line"><b>50%</b> of lawyers are clinically depressed.</p>
+    <p>Yet millions keep racing into careers like it, chasing the means goal (the title, the firm, the bar exam) instead of the end goal: a life of meaning, contribution, respect, and quality. In the masterclass, you'll learn to spot the difference in your own goals, fast.</p>
+  </div>
+</section>
+
+<!-- WHAT YOU'LL DISCOVER -->
+<section>
+  <div class="wrap">
+    <div class="narrow center">
+      <p class="eyebrow">What you'll discover</p>
+      <h2>38 minutes. One pen. Your own answers.</h2>
+    </div>
+    <div class="steps">
+      <div class="step"><div class="node">1</div>
+        <h3>Spot the trap you might already be in</h3>
+        <p>Means goals versus end goals, and why so many successful people are succeeding at things they never wanted.</p>
+      </div>
+      <div class="step"><div class="node">2</div>
+        <h3>Do the exercise that's powered over a million breakthroughs</h3>
+        <p>The 3 Most Important Questions: a written technique that surfaces what you want beneath everyone else's expectations.</p>
+      </div>
+      <div class="step"><div class="node">3</div>
+        <h3>Discover what you actually want from your life</h3>
+        <p>A clear written answer to the question you've quietly stopped asking yourself. Across health, relationships, career, and purpose.</p>
+      </div>
+      <div class="step"><div class="node">4</div>
+        <h3>Walk away and use it</h3>
+        <p>A small daily habit that starts moving things, sometimes within weeks. You leave with the page, and what to do with it.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROOF -->
+<section style="background:#fafbfd">
+  <div class="wrap">
+    <div class="narrow center">
+      <p class="eyebrow">Real students, real words</p>
+      <h2>From running someone else's script to writing their own</h2>
+    </div>
+    <div class="quotes">
+      <div class="quote"><div class="stars">★★★★★</div>
+        <p>"Before this program I was stuck, feeling lost and had many fears. I had lost my job and had no income. Through the programme I discovered my full potential and found my purpose. I am now starting my new business, full of passion and self-confidence."</p>
+        <div class="who"><img class="av" src="assets/stories/maribel.jpg" alt="Maribel Ariza Luque"><span><strong>Maribel Ariza Luque</strong><br>Psychologist, Málaga, Spain</span></div>
+      </div>
+      <div class="quote"><div class="stars">★★★★★</div>
+        <p>"Before this program I felt I was aimless, just trying to figure out how to get through work every day. After this program I have discovered what I believe my true purpose is. This is the best education I feel I have received throughout my entire life."</p>
+        <div class="who"><img class="av" src="assets/stories/malie.jpg" alt="Malie Carvalho"><span><strong>Malie Carvalho</strong><br>Clinical Mental Health Counselor, Hilo, United States</span></div>
+      </div>
+      <div class="quote"><div class="stars">★★★★★</div>
+        <p>"The clarity I have now compared to before is out of this world. Instead of running away or accepting mediocre, I am turning up as the most loving and kind wife I can be, and turning my marriage into what I have been dreaming about."</p>
+        <div class="who"><img class="av" src="assets/stories/anita.jpg" alt="Anita Sugavanam"><span><strong>Anita Sugavanam</strong><br>Consultant Anaesthetist, Hove, United Kingdom</span></div>
+      </div>
+      <div class="quote"><div class="stars">★★★★★</div>
+        <p>"Before discovering Mindvalley, I felt lost and yearned for knowledge and wisdom. I found purpose and meaning. I became a best-selling author and am excited about the future."</p>
+        <div class="who"><span class="mono" style="background:#7A12D4">J</span><span><strong>Jaime Lunquist-Munoz</strong><br>Author, Santa Ana, United States</span></div>
+      </div>
+    </div>
+    <p class="center" style="margin-top:40px"><a class="btn" href="#reserve">Reserve my spot now</a></p>
+  </div>
+</section>
+
+<!-- VISHEN -->
+<section class="vishen">
+  <div class="wrap">
+    <img class="headshot" src="assets/vishen-headshot.jpg" alt="Vishen Lakhiani, founder and CEO of Mindvalley">
+    <div>
+      <p class="eyebrow">Your teacher</p>
+      <h2>Meet Vishen Lakhiani</h2>
+      <p>Founder of Mindvalley, teaching personal growth to over 20 million people in nearly every country in the world. Two-time New York Times bestselling author of The Code of the Extraordinary Mind, translated into 25+ languages.</p>
+      <p>He has spent 25 years on one question: what does it actually take for an ordinary person to live an extraordinary life? It started the day he stopped running someone else's script.</p>
+      <div class="logos"><span>The New York Times</span><span>BBC</span><span>Forbes</span><span>CNN</span><span>USA Today</span><span>Inc.</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- FORM (FIXED COMPONENT) -->
+<section class="form-section" id="reserve">
+  <div class="wrap center">
+    <h2>Reserve your free spot</h2>
+    <p class="sub">Pick the session that works for you. All times are shown in your local time.</p>
+    <div class="form-card">
+      <label>Name</label><input type="text" placeholder="Your name">
+      <label>Email</label><input type="email" placeholder="Your email address">
+      <label>Select Date</label><select><option>Choose a date</option></select>
+      <label>Select Time</label><select><option>Choose a time</option></select>
+      <a class="btn" href="#">Reserve my spot now</a>
+      <p class="legal">By signing up, you agree to our Terms of Use and Privacy Policy. We'll send you session reminders by email. You can unsubscribe at any time.</p>
+    </div>
+    <p class="fixed-note">Fixed sign-up component, unchanged from live page</p>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section>
+  <div class="wrap narrow">
+    <h2 class="center" style="margin-bottom:28px">Questions, answered</h2>
+    <details><summary>How long is the masterclass?</summary><p>38 minutes. You'll do the core exercise live with Vishen, so have a pen and one sheet of paper ready.</p></details>
+    <details><summary>Is it really free?</summary><p>Yes, completely free. The exercise and everything you write down is yours to keep, whatever you decide afterwards.</p></details>
+    <details><summary>Is this for me if my life looks fine on paper?</summary><p>Especially then. The masterclass was built for people whose lives look right on the outside but feel like someone else's plan on the inside.</p></details>
+    <details><summary>What if I can't attend live?</summary><p>Pick the session time that suits you best. The masterclass is playing for a limited time only.</p></details>
+    <p class="center" style="margin-top:36px"><a class="btn" href="#reserve">Reserve my spot now</a></p>
+  </div>
+</section>
+
+<footer>
+  The content of this page is based on personal experiences and is for informational purposes only. Individual results may vary, and no guarantees of specific outcomes are made.
+</footer>
+
+</body>
+</html>

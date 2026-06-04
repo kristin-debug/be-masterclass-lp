@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Masters Know Exactly What They Want | Free Masterclass with Vishen Lakhiani</title>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --mv-purple:#7A12D4; --mv-purple-dark:#5E0EA6; --mv-blue:#7ABFFF;
+  --mv-bg-blue:#EBF5FF; --mv-bg-purple:#F5E7FF;
+  --mv-ink:#1A1A2A; --mv-ink-soft:#4A4A5A; --mv-white:#FFFFFF;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Hanken Grotesk',Verdana,system-ui,sans-serif;color:var(--mv-ink);background:var(--mv-white);line-height:1.65;font-size:18px}
+.wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+.narrow{max-width:700px;margin:0 auto}
+.eyebrow{font-size:13px;text-transform:uppercase;letter-spacing:.12em;font-weight:700;color:var(--mv-purple)}
+h1{font-size:clamp(36px,5.2vw,58px);font-weight:800;line-height:1.07;letter-spacing:-.01em;margin:18px 0}
+h2{font-size:clamp(26px,3.4vw,38px);font-weight:700;line-height:1.15;margin-bottom:16px}
+.sub{font-size:clamp(18px,2vw,21px);color:var(--mv-ink-soft)}
+.btn{display:inline-block;background:var(--mv-purple);color:#fff;border:none;border-radius:60px;padding:18px 42px;font-family:inherit;font-size:17px;font-weight:700;cursor:pointer;text-decoration:none;transition:background .15s}
+.btn:hover{background:var(--mv-purple-dark)}
+section{padding:74px 0}
+.center{text-align:center}
+
+/* hero with rating strip */
+.hero{background:linear-gradient(180deg,var(--mv-bg-blue) 0%,#fff 92%);padding:60px 0 16px;text-align:center}
+.hero-note{margin-top:16px;font-size:15px;color:var(--mv-ink-soft)}
+.hero .sub{max-width:680px;margin:0 auto}
+.ratingline{display:inline-flex;align-items:center;gap:10px;background:#fff;border:1px solid #d8e6f7;border-radius:60px;padding:8px 20px;font-size:14px;font-weight:600;margin-bottom:8px;box-shadow:0 4px 16px rgba(122,191,255,.18)}
+.ratingline .stars{color:#F5A623;letter-spacing:1px}
+
+/* proof bar */
+.proofbar{background:var(--mv-ink);color:#fff}
+.proofbar .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;padding:36px 24px;text-align:center}
+.proofbar .n{font-size:clamp(28px,4vw,40px);font-weight:800;color:var(--mv-blue);line-height:1}
+.proofbar .l{font-size:13.5px;color:#cfc8de;margin-top:6px}
+
+/* master principle */
+.master{background:var(--mv-bg-purple)}
+.master .pull{font-size:clamp(26px,3.6vw,40px);font-weight:800;line-height:1.2;max-width:760px;margin:0 auto 18px;text-align:center}
+.master .pull span{color:var(--mv-purple)}
+
+/* cases */
+.cases{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:36px;align-items:stretch}
+.case{background:#fff;border-radius:16px;padding:32px;border:1px solid #ece4f6;box-shadow:0 8px 30px rgba(122,18,212,.07);display:flex;flex-direction:column}
+.case .big{font-size:21px;font-weight:800;line-height:1.3;margin-bottom:10px}
+.case .big span{color:var(--mv-purple)}
+.case p{font-size:15.5px;color:var(--mv-ink-soft)}
+.case .who{display:flex;align-items:center;gap:12px;margin-top:auto;padding-top:18px;font-size:13.5px;color:var(--mv-ink-soft);font-weight:400}
+.case .who .av,.case .who .mono{width:46px;height:46px;border-radius:50%;flex:0 0 46px}
+.case .who .av{object-fit:cover}
+.case .who .mono{display:flex;align-items:center;justify-content:center;color:#fff;font-weight:800;font-size:18px}
+.case .who strong{color:var(--mv-ink)}
+
+/* testimonial wall */
+.wall{columns:3;column-gap:22px;margin-top:36px}
+.tcard{break-inside:avoid;background:#fff;border:1px solid #e8eef6;border-radius:14px;padding:24px;margin-bottom:22px;box-shadow:0 6px 22px rgba(26,26,42,.05)}
+.tcard .stars{color:#F5A623;letter-spacing:2px;font-size:13px;margin-bottom:10px}
+.tcard p{font-size:15px;margin-bottom:12px}
+.tcard .who{display:flex;align-items:center;gap:11px;font-size:13px;color:var(--mv-ink-soft)}
+.tcard .who .av,.tcard .who .mono{width:44px;height:44px;border-radius:50%;flex:0 0 44px}
+.tcard .who .av{object-fit:cover}
+.tcard .who .mono{display:flex;align-items:center;justify-content:center;color:#fff;font-weight:800;font-size:17px}
+.tcard .who strong{color:var(--mv-ink)}
+
+/* bullets */
+.bullets{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:36px}
+.bullet{display:flex;gap:16px;align-items:flex-start}
+.bullet .tick{flex:0 0 28px;height:28px;border-radius:50%;background:var(--mv-bg-blue);color:var(--mv-purple);display:flex;align-items:center;justify-content:center;font-weight:800;margin-top:3px;font-size:15px}
+.bullet h3{font-size:18px;margin-bottom:4px}
+.bullet p{color:var(--mv-ink-soft);font-size:15.5px}
+
+/* vishen */
+.vishen{background:var(--mv-ink);color:#fff}
+.vishen .wrap{display:grid;grid-template-columns:380px 1fr;gap:48px;align-items:center}
+.headshot{width:100%;aspect-ratio:1/1;border-radius:14px;object-fit:cover;object-position:center;display:block}
+.vishen p{color:#cfc8de;font-size:16.5px;margin-bottom:14px}
+.logos{display:flex;gap:26px;flex-wrap:wrap;margin-top:22px;font-weight:700;font-size:14px;letter-spacing:.05em;color:#8d83a3}
+.celeb{font-size:15px;color:#cfc8de;margin-top:18px;border-top:1px solid #33304a;padding-top:18px}
+
+/* form */
+.form-section{background:var(--mv-bg-blue)}
+.form-card{background:#fff;border-radius:18px;padding:42px;max-width:560px;margin:36px auto 0;box-shadow:0 14px 44px rgba(26,26,42,.09);text-align:left}
+.form-card label{display:block;font-size:14px;font-weight:600;margin:16px 0 6px}
+.form-card input,.form-card select{width:100%;padding:14px 16px;border:1.5px solid #d9dce6;border-radius:10px;font-family:inherit;font-size:16px;background:#fff}
+.form-card .btn{width:100%;margin-top:24px;text-align:center}
+.legal{font-size:12px;color:var(--mv-ink-soft);margin-top:16px;line-height:1.5}
+.fixed-note{font-size:11px;color:#b0a8c2;text-align:center;margin-top:10px;text-transform:uppercase;letter-spacing:.08em}
+
+/* faq */
+details{border-bottom:1px solid #e8e4f0;padding:18px 0}
+summary{font-weight:700;font-size:17px;cursor:pointer;list-style:none;display:flex;justify-content:space-between}
+summary::after{content:"+";color:var(--mv-purple);font-size:22px;font-weight:400}
+details[open] summary::after{content:"–"}
+details p{margin-top:10px;color:var(--mv-ink-soft);font-size:16px}
+
+footer{padding:40px 0;text-align:center;font-size:12.5px;color:#9a96a8;max-width:680px;margin:0 auto}
+
+@media(max-width:860px){
+  .proofbar .wrap{grid-template-columns:1fr 1fr;gap:28px}
+  .cases,.bullets{grid-template-columns:1fr}
+  .wall{columns:1}
+  .vishen .wrap{grid-template-columns:1fr}
+  section{padding:56px 0}
+}
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="wrap">
+    <div class="ratingline"><span class="stars">★★★★★</span> Rated 4.94 by 1.6 million participants</div>
+    <p class="eyebrow">Free Masterclass with Vishen Lakhiani</p>
+    <h1>Masters know exactly<br>what they want.</h1>
+    <p class="sub">The single trait every extraordinary person shares is absolute clarity. In this free 38-minute masterclass, Vishen Lakhiani walks you through the exercise over 1 million people have used to get it: the 3 Most Important Questions.</p>
+    <p style="margin-top:30px"><a class="btn" href="#reserve">Reserve my spot now</a></p>
+    <p class="hero-note">Free to attend &middot; 38 minutes &middot; Playing for a limited time</p>
+  </div>
+</header>
+
+<!-- PROOF BAR -->
+<section class="proofbar" style="padding:0">
+  <div class="wrap">
+    <div><div class="n">1M+</div><div class="l">people have done the exercise</div></div>
+    <div><div class="n">800+</div><div class="l">documented case studies</div></div>
+    <div><div class="n">4.94</div><div class="l">average rating</div></div>
+    <div><div class="n">20M+</div><div class="l">Mindvalley students worldwide</div></div>
+  </div>
+</section>
+
+<!-- MASTER PRINCIPLE -->
+<section class="master">
+  <div class="wrap">
+    <p class="pull">"The master <span>never changes</span> his mind."</p>
+    <p class="sub center narrow">Most people flip-flop about what they want, sending a new order to the universe every week. Masters hold one clear picture. Done properly, the 3 Most Important Questions isn't just a clarity exercise. It's one of the most powerful manifesting techniques Vishen has ever taught.</p>
+  </div>
+</section>
+
+<!-- WHAT YOU'LL LEARN -->
+<section>
+  <div class="wrap">
+    <div class="narrow center">
+      <p class="eyebrow">In your 38 minutes</p>
+      <h2>What you'll walk away with</h2>
+    </div>
+    <div class="bullets">
+      <div class="bullet"><div class="tick">1</div><div>
+        <h3>A written answer to what you actually want</h3>
+        <p>Across your relationships, career, health, and purpose. Clear enough to read back every morning.</p>
+      </div></div>
+      <div class="bullet"><div class="tick">2</div><div>
+        <h3>Why masters never change their mind</h3>
+        <p>It's not stubbornness. It's a kind of clarity most people don't realize exists, and how to reach it.</p>
+      </div></div>
+      <div class="bullet"><div class="tick">3</div><div>
+        <h3>The means goals vs end goals reframe</h3>
+        <p>How to stop being successful at things you don't actually want, fast.</p>
+      </div></div>
+      <div class="bullet"><div class="tick">4</div><div>
+        <h3>A daily practice that starts the shift</h3>
+        <p>The 30-second habit that turns one page into the synchronicities students keep writing in to describe.</p>
+      </div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CASE STUDIES -->
+<section>
+  <div class="wrap">
+    <div class="narrow center">
+      <p class="eyebrow">What clarity set in motion</p>
+      <h2>Two people. One sheet of paper each.</h2>
+    </div>
+    <div class="cases">
+      <div class="case">
+        <p class="big">From <span>$0 to a six-figure business</span> in six months</p>
+        <p>Cathy Madeo did this exercise as a newly separated single mom, sharing one bedroom with her young daughter. Within six months she turned $0 into a six-figure business with customers in over 40 countries.</p>
+        <div class="who"><img class="av" src="assets/stories/cathy.jpg" alt="Cathy Madeo"><span><strong>Cathy Madeo</strong><br>Founder, Cathy Madeo Yoga</span></div>
+      </div>
+      <div class="case">
+        <p class="big">From content writer to <span>TED speaker and author</span></p>
+        <p>Ronan wrote "speak at a TED Talk" in his columns as a 25-year-old content writer in Brazil. One by one, every goal came true. Today he's a published fitness author with a quarter-million following.</p>
+        <div class="who"><img class="av" src="assets/stories/ronan.jpg" alt="Ronan Diego de Oliveira"><span><strong>Ronan Diego de Oliveira</strong><br>Author &amp; Mindvalley Trainer, Brazil</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIAL WALL -->
+<section style="background:#fafbfd">
+  <div class="wrap">
+    <div class="narrow center">
+      <p class="eyebrow">From the 25,000+ stories on Mindvalley</p>
+      <h2>"The opportunities are just coming out of nowhere"</h2>
+    </div>
+    <div class="wall">
+      <div class="tcard"><div class="stars">★★★★★</div>
+        <p>"I took this class and my life has drastically changed. I am much happier now, my relationship with my son is much better, I have switched jobs. I am manifesting so much now. The opportunities are just coming out of nowhere."</p>
+        <div class="who"><span class="mono" style="background:#7ABFFF">K</span><span><strong>Katie Moore</strong><br>United States</span></div>
+      </div>
+      <div class="tcard"><div class="stars">★★★★★</div>
+        <p>"I am empowered with clarity and lessons on what I want in life. I am now clear on my end goals as I work toward them."</p>
+        <div class="who"><img class="av" src="assets/stories/bathandwa.jpg" alt="Bathandwa Kwababa"><span><strong>Bathandwa Kwababa</strong><br>Founder of NPO, Pretoria, South Africa</span></div>
+      </div>
+      <div class="tcard"><div class="stars">★★★★★</div>
+        <p>"With this program I set my goal and improved my trading at an unbelievable level in a matter of 4 weeks. I better understand that the Universe gives me what I am, not what I want."</p>
+        <div class="who"><img class="av" src="assets/stories/edmond.jpg" alt="Edmond Nanoukon"><span><strong>Edmond Nanoukon</strong><br>Life Coach, Stamford, United States</span></div>
+      </div>
+      <div class="tcard"><div class="stars">★★★★★</div>
+        <p>"Since learning how to bend reality I exist at a whole new level. My universe has expanded beyond words, all the while I am sitting on the couch. I cannot thank you enough for this course."</p>
+        <div class="who"><img class="av" src="assets/stories/elke.jpg" alt="Elke Hutton"><span><strong>Elke Hutton</strong><br>Astrologer, Shellbrook, Canada</span></div>
+      </div>
+      <div class="tcard"><div class="stars">★★★★★</div>
+        <p>"The biggest aha moment for me was that I don't need to be realistic in setting goals in the 3 Most Important Questions part. What a lifetime gift."</p>
+        <div class="who"><img class="av" src="assets/stories/ramina.jpg" alt="Ramina Murshudova"><span><strong>Ramina Murshudova</strong><br>Education Specialist, Baku, Azerbaijan</span></div>
+      </div>
+      <div class="tcard"><div class="stars">★★★★★</div>
+        <p>"When writing down all my end goals in the 3MIQ, I just couldn't figure out how I'd achieve them. Now, right after finishing, I know exactly the next step I must take."</p>
+        <div class="who"><span class="mono" style="background:#7A12D4">L</span><span><strong>La Luna</strong><br>Yoga Teacher & Wellness Coach, Phu Quoc, Vietnam</span></div>
+      </div>
+    </div>
+    <p class="center" style="margin-top:30px"><a class="btn" href="#reserve">Reserve my spot now</a></p>
+  </div>
+</section>
+
+<!-- VISHEN -->
+<section class="vishen">
+  <div class="wrap">
+    <img class="headshot" src="assets/vishen-headshot.jpg" alt="Vishen Lakhiani, founder and CEO of Mindvalley">
+    <div>
+      <p class="eyebrow" style="color:var(--mv-blue)">Your teacher</p>
+      <h2>Meet Vishen Lakhiani</h2>
+      <p>Founder of Mindvalley, teaching personal growth to over 20 million people in nearly every country in the world. Two-time New York Times bestselling author of The Code of the Extraordinary Mind, translated into 25+ languages.</p>
+      <p>He has spent 25 years studying what it takes for an ordinary person to live an extraordinary life, working with Fortune 500 companies, governments, and millions of students.</p>
+      <p class="celeb">The techniques he teaches have been used by Bianca Andreescu, NFL Hall of Famer Tony Gonzalez, and R&B star Miguel, who told Billboard he meditates to these practices before going on stage.</p>
+      <div class="logos"><span>The New York Times</span><span>BBC</span><span>Forbes</span><span>CNN</span><span>USA Today</span><span>Inc.</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- FORM (FIXED COMPONENT) -->
+<section class="form-section" id="reserve">
+  <div class="wrap center">
+    <h2>Reserve your free spot</h2>
+    <p class="sub">Pick the session that works for you. All times are shown in your local time.</p>
+    <div class="form-card">
+      <label>Name</label><input type="text" placeholder="Your name">
+      <label>Email</label><input type="email" placeholder="Your email address">
+      <label>Select Date</label><select><option>Choose a date</option></select>
+      <label>Select Time</label><select><option>Choose a time</option></select>
+      <a class="btn" href="#">Reserve my spot now</a>
+      <p class="legal">By signing up, you agree to our Terms of Use and Privacy Policy. We'll send you session reminders by email. You can unsubscribe at any time.</p>
+    </div>
+    <p class="fixed-note">Fixed sign-up component, unchanged from live page</p>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section>
+  <div class="wrap narrow">
+    <h2 class="center" style="margin-bottom:28px">Questions, answered</h2>
+    <details><summary>How long is the masterclass?</summary><p>38 minutes. You'll do the core exercise live with Vishen, so have a pen and one sheet of paper ready.</p></details>
+    <details><summary>Is it really free?</summary><p>Yes, completely free. The exercise and everything you write down is yours to keep, whatever you decide afterwards.</p></details>
+    <details><summary>Is this about manifesting, or goal setting?</summary><p>Both. You'll get clear on what you want, and learn why that clarity is the foundation of every manifesting technique Vishen teaches.</p></details>
+    <details><summary>What if I can't attend live?</summary><p>Pick the session time that suits you best. The masterclass is playing for a limited time only.</p></details>
+    <p class="center" style="margin-top:36px"><a class="btn" href="#reserve">Reserve my spot now</a></p>
+  </div>
+</section>
+
+<footer>
+  The content of this page is based on personal experiences and is for informational purposes only. Individual results may vary, and no guarantees of specific outcomes are made.
+</footer>
+
+</body>
+</html>
