@@ -154,9 +154,16 @@ footer{padding:40px 0;text-align:center;font-size:12.5px;color:#9a96a8;max-width
 
 @media(max-width:860px){
   .hero .wrap{grid-template-columns:1fr;gap:40px}
+  .hero>.wrap>div,.paper{min-width:0}
   .cases,.quotes{grid-template-columns:1fr}
   .vishen .wrap{grid-template-columns:1fr}
   section{padding:56px 0}
+  /* paper must fit a phone: let handwriting wrap instead of forcing width */
+  .paper{--ruleH:30px;padding:22px 18px}
+  .paper h3{font-size:19px}
+  .paper-col{padding:0 9px}
+  .paper-col h4{font-size:21px}
+  .paper-col li{font-size:16px;white-space:normal}
 }
 </style>
 </head>
